@@ -1,0 +1,13 @@
+# Build artifacts
+/target
+**/target
+
+# Secrets & local config — only the .example ships
+*.env
+!lyra.env.example
+lyra.env
+
+# Backups, logs, runtime state
+*.bak*
+*.log
+data/
